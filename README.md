@@ -78,8 +78,3 @@ The tests cover candidate calculation, solving and backtracking, invalid and uns
 - Generation uses shuffled variations of a base grid; it does not sample all completed Sudoku grids uniformly or provide difficulty ratings.
 - The notebook lists the search history; it does not yet animate the board step by step.
 - Potential extensions include saving puzzles and solve histories, measuring search effort across puzzle sets, and experimenting with additional deduction rules.
-
-
-## Development
-
-This project was developed with assistance from OpenAI's GPT-based Codex assistant. The design grew from a discussion about cryptography, Sudoku, and P versus NP; the assistant helped write the application, tests, and documentation.
